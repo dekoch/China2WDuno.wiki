@@ -1,0 +1,1 @@
+[Servo SG90 datasheet (.pdf)](https://raw.githubusercontent.com/dekoch/China2WDuno/master/doc/SG90Servo.pdf)
