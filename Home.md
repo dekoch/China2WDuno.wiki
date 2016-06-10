@@ -7,3 +7,5 @@ This Project use a 2WD Chassis from aliexpress, including:
 * HC-SR04
 * L298N
 * SG90
+
+![](https://raw.githubusercontent.com/dekoch/China2WDuno/master/img/2WD.jpg)
