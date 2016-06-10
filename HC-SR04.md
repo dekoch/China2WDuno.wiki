@@ -1,0 +1,1 @@
+[HC-SR04 datasheet (.pdf)](https://raw.githubusercontent.com/dekoch/China2WDuno/master/doc/HC-SR04.pdf)
